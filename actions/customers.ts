@@ -8,6 +8,11 @@ import { eq } from "drizzle-orm"
 export async function getCustomerByUserId(
   userId: string
 ): Promise<SelectCustomer | null> {
+  if (!db) {
+    console.warn("Database not available")
+    return null
+  }
+
   const customer = await db.query.customers.findFirst({
     where: eq(customers.userId, userId)
   })
@@ -22,6 +27,15 @@ export async function getBillingDataByUserId(userId: string): Promise<{
 }> {
   // Get Clerk user data
   const user = await currentUser()
+
+  if (!db) {
+    console.warn("Database not available")
+    return {
+      customer: null,
+      clerkEmail: user?.emailAddresses[0]?.emailAddress || null,
+      stripeEmail: null
+    }
+  }
 
   // Get profile to fetch Stripe customer ID
   const customer = await db.query.customers.findFirst({
@@ -43,6 +57,11 @@ export async function getBillingDataByUserId(userId: string): Promise<{
 export async function createCustomer(
   userId: string
 ): Promise<{ isSuccess: boolean; data?: SelectCustomer }> {
+  if (!db) {
+    console.warn("Database not available")
+    return { isSuccess: false }
+  }
+
   try {
     const [newCustomer] = await db
       .insert(customers)
@@ -67,6 +86,11 @@ export async function updateCustomerByUserId(
   userId: string,
   updates: Partial<SelectCustomer>
 ): Promise<{ isSuccess: boolean; data?: SelectCustomer }> {
+  if (!db) {
+    console.warn("Database not available")
+    return { isSuccess: false }
+  }
+
   try {
     const [updatedCustomer] = await db
       .update(customers)
@@ -89,6 +113,11 @@ export async function updateCustomerByStripeCustomerId(
   stripeCustomerId: string,
   updates: Partial<SelectCustomer>
 ): Promise<{ isSuccess: boolean; data?: SelectCustomer }> {
+  if (!db) {
+    console.warn("Database not available")
+    return { isSuccess: false }
+  }
+
   try {
     const [updatedCustomer] = await db
       .update(customers)

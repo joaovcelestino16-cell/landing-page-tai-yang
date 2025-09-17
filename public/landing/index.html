@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instituto Tai Yang - Acupuntura Médica</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="/landing/landing-page.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <img src="https://institutotaiyang.growdoc.com.br/wp-content/uploads/2025/02/tai-yang-logo.webp" alt="Instituto Tai Yang" class="logo-img">
+                </div>
+                <div class="header-info">
+                    <div class="location">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Moema - São Paulo - SP</span>
+                    </div>
+                    <div class="specialty">
+                        <span>Acupuntura médica</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-background">
+            <img src="https://institutotaiyang.growdoc.com.br/wp-content/uploads/2025/02/BG-Desktop.png" alt="Background" class="hero-bg-img">
+        </div>
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="hero-title">Transforme sua vida com a <span class="highlight">Acupuntura Médica</span></h1>
+                    <p class="hero-subtitle">Tratamento especializado para aliviar dores, reduzir estresse e melhorar sua qualidade de vida</p>
+                    <div class="hero-buttons">
+                        <button class="btn btn-primary" onclick="scrollToForm()">
+                            <i class="fas fa-calendar-check"></i>
+                            Agendar Consulta
+                        </button>
+                        <button class="btn btn-secondary" onclick="scrollToServices()">
+                            <i class="fas fa-info-circle"></i>
+                            Saiba Mais
+                        </button>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <div class="hero-card">
+                        <div class="card-content">
+                            <h3>Tratamento Personalizado</h3>
+                            <p>Atendimento individualizado para suas necessidades específicas</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Problems Section -->
+    <section class="problems" id="problems">
+        <div class="container">
+            <h2 class="section-title">Problemas que a Acupuntura Resolve</h2>
+            <div class="problems-grid">
+                <div class="problem-card">
+                    <div class="problem-number">01</div>
+                    <div class="problem-content">
+                        <h3>Desconforto físico</h3>
+                        <p>causado pelo trabalho em home office ou por horas trabalhando em escritório.</p>
+                    </div>
+                </div>
+                <div class="problem-card">
+                    <div class="problem-number">02</div>
+                    <div class="problem-content">
+                        <h3>Estresse, ansiedade e insônia</h3>
+                        <p>que impactam sua qualidade de vida...</p>
+                    </div>
+                </div>
+                <div class="problem-card">
+                    <div class="problem-number">03</div>
+                    <div class="problem-content">
+                        <h3>Desconforto físico</h3>
+                        <p>causado pelo trabalho em home office ou por horas trabalhando em escritório.</p>
+                    </div>
+                </div>
+                <div class="problem-card">
+                    <div class="problem-number">04</div>
+                    <div class="problem-content">
+                        <h3>Estresse, ansiedade e insônia</h3>
+                        <p>que impactam sua qualidade de vida...</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="container">
+            <h2 class="section-title">Nossos Serviços</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-user-md"></i>
+                    </div>
+                    <h3>Atendimento Personalizado</h3>
+                    <p>Oferecemos horários flexíveis e atendimento domiciliar quando necessário, adaptando-nos à sua rotina. Nosso compromisso é garantir a continuidade e eficácia do seu tratamento.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="far fa-chart-bar"></i>
+                    </div>
+                    <h3>Acompanhamento Flexível</h3>
+                    <p>Oferecemos horários flexíveis e atendimento domiciliar quando necessário, adaptando-nos à sua rotina. Nosso compromisso é garantir a continuidade e eficácia do seu tratamento.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3>Tratamento Especializado</h3>
+                    <p>Oferecemos horários flexíveis e atendimento domiciliar quando necessário, adaptando-nos à sua rotina. Nosso compromisso é garantir a continuidade e eficácia do seu tratamento.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta" id="cta">
+        <div class="container">
+            <div class="cta-content">
+                <div class="cta-text">
+                    <h2>Pronto para transformar sua vida?</h2>
+                    <p>Agende sua consulta e descubra como a acupuntura médica pode ajudar você</p>
+                </div>
+                <div class="cta-form">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Nome e Sobrenome</label>
+                            <input type="text" id="name" name="name" placeholder="Ex: Julia Nascimento" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">DDD + Whatsapp</label>
+                            <input type="tel" id="phone" name="phone" placeholder="Ex: 31999996666" required>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">
+                            <i class="fas fa-calendar-check"></i>
+                            Agendar Consulta
+                        </button>
+                        <p class="form-disclaimer">
+                            <strong>ATENÇÃO:</strong> Todos os atendimentos são particulares!
+                        </p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <img src="https://institutotaiyang.growdoc.com.br/wp-content/uploads/2025/02/tai-yang-logo.webp" alt="Instituto Tai Yang" class="logo-img">
+                </div>
+                <div class="footer-info">
+                    <p>&copy; 2025 Instituto Tai Yang. Todos os direitos reservados.</p>
+                    <p>Moema - São Paulo - SP</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="/landing/landing-page.js"></script>
+</body>
+</html>

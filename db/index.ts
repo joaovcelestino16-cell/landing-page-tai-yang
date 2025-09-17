@@ -6,9 +6,6 @@ import { customers } from "./schema/customers"
 config({ path: ".env.local" })
 
 const databaseUrl = process.env.DATABASE_URL
-if (!databaseUrl) {
-  throw new Error("DATABASE_URL is not set")
-}
 
 const dbSchema = {
   // tables
@@ -21,4 +18,5 @@ function initializeDb(url: string) {
   return drizzlePostgres(client, { schema: dbSchema })
 }
 
-export const db = initializeDb(databaseUrl)
+// Export db only if DATABASE_URL is set, otherwise export null
+export const db = databaseUrl ? initializeDb(databaseUrl) : null
